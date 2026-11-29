@@ -1,0 +1,6 @@
+{
+  "appId": "com.mylife.space",
+  "appName": "MyLife Space",
+  "webDir": "www",
+  "android": { "backgroundColor": "#0F172A" }
+}
